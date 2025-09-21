@@ -1,0 +1,27 @@
+@import"colors";
+
+/* Nest Nav */
+@mixin flex-center($direction: row, $justify: left, $align: center) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+}
+nav ul li {
+    @include flex-center;
+    align-items: start;
+    list-style: none;
+    float: left;
+    color: $light-gray; 
+    margin: 10px;
+}
+
+nav ul li a{
+    @include flex-center;
+    align-items: start;
+    list-style: none;
+    float: left;
+    color: $light-gray;
+    text-decoration: none;
+}
+

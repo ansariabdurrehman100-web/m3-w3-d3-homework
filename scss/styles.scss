@@ -1,0 +1,85 @@
+
+
+/* Variables */
+@import "nav";
+/* Nest Main */
+body{
+  background-color: $gold;
+}
+main {
+    background-color: $white;
+    width: 100%;
+    min-height:90%;
+    justify-content: space-around;
+}
+
+// Mixin or Extend for button
+.intro {
+  display: flex;              
+  justify-content: space-between; 
+  align-items: center;        
+  gap: 2rem;                  
+  margin: 2rem auto;
+  max-width: 95%;
+  background-color: $light-gray;
+}
+
+#intro-text {
+  flex: 1;  /* text takes available space */
+  font-size: 1.2rem;
+  color: #333;
+  background-color: $light-gray;
+  height: 90%;
+  width: 90%;
+  align-items: center;
+  justify-content: center; 
+  //@include flex-center;
+}
+
+#intro-text 
+
+#intro-image {
+  flex: 1;  
+  flex:50%;                   
+  display: flex;
+  width: 100%;
+  
+  justify-content: center; 
+  height: 100%;  
+}
+
+#intro-image img {
+  object-fit: 100%;
+  max-width: 100%;            
+  height: auto;
+  border-radius: 1px;
+  height: 100%;
+}
+
+main {
+  display: flex;              
+  justify-content: space-around; 
+  align-items: center;        
+  gap: 1%;                 
+  padding: 20px;
+}
+
+#intro-text {
+  flex: 1; 
+  max-width: 100%;
+  background-color: $light-gray;
+  align-items: center;     
+ }
+
+#intro-image {
+  flex: 1;
+}
+.submit-buttton{
+  background-color: $gold;
+  color: $white;
+  padding: auto;
+  margin: 10px;
+  border: $light-gray solid 3px;
+  height: 50px;
+  width: auto;
+}

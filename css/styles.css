@@ -1,0 +1,106 @@
+/* Variables */
+/* Nest Nav */
+nav ul li {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  align-items: center;
+  align-items: start;
+  list-style: none;
+  float: left;
+  color: rgb(212, 213, 216);
+  margin: 10px;
+}
+
+nav ul li a {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  align-items: center;
+  align-items: start;
+  list-style: none;
+  float: left;
+  color: rgb(212, 213, 216);
+  text-decoration: none;
+}
+
+/* Nest Main */
+body {
+  background-color: rgb(218, 170, 14);
+}
+
+main {
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  min-height: 90%;
+  justify-content: space-around;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 95%;
+  background-color: rgb(212, 213, 216);
+}
+
+#intro-text {
+  flex: 1; /* text takes available space */
+  font-size: 1.2rem;
+  color: #333;
+  background-color: rgb(212, 213, 216);
+  height: 90%;
+  width: 90%;
+  align-items: center;
+  justify-content: center;
+}
+
+#intro-text #intro-image {
+  flex: 1;
+  flex: 50%;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  height: 100%;
+}
+
+#intro-image img {
+  object-fit: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 1px;
+  height: 100%;
+}
+
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1%;
+  padding: 20px;
+}
+
+#intro-text {
+  flex: 1;
+  max-width: 100%;
+  background-color: rgb(212, 213, 216);
+  align-items: center;
+}
+
+#intro-image {
+  flex: 1;
+}
+
+.submit-buttton {
+  background-color: rgb(218, 170, 14);
+  color: rgb(255, 255, 255);
+  padding: auto;
+  margin: 10px;
+  border: rgb(212, 213, 216) solid 3px;
+  height: 50px;
+  width: auto;
+}
+
+/*# sourceMappingURL=styles.css.map */
